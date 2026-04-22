@@ -60,7 +60,7 @@ async function updateData(target, idTask, desc) {
     const task = findData.findIndex((item) => item.id === Number(idTask));
 
     // update data
-    if (task) {
+    if (task !== -1) {
       if (target == "update") {
         findData[task].description = desc;
         findData[task].updatedAt = new Date().toISOString();
